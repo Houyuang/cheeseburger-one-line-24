@@ -3,9 +3,9 @@ import { dirname, join } from "node:path";
 
 // One-line classic cheeseburger: bun, thin patty, American cheese,
 // pickles, diced onion, ketchup and mustard, wrapped to steam.
-// Revision: 45g/90s amounts kept, filler cut to fit the 160 gate.
+// Revision r24-rework: salted patty, steam-melt wrap ending. Synced to entry.txt.
 const entry =
-  "Toast a soft bun; sear a 45g beef patty 90 seconds a side, melt American cheese on it, stack pickles, diced onion, ketchup and mustard, wrap 1 minute.";
+  "Toast a soft bun; sear a salted 45g beef patty 90s a side, melt American cheese on it, stack pickles, diced onion, ketchup and mustard, wrap to steam-melt.";
 
 if (entry.length < 1 || entry.length > 160 || entry.includes("\n")) {
   console.error(`gate check failed: ${entry.length} chars`);
