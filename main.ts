@@ -17,6 +17,10 @@ for (const must of ["bun", "patty", "cheese", "pickles", "onion"]) {
     process.exit(1);
   }
 }
+if (entry.includes("  ") || !entry.includes("45g")) {
+  console.error("form check failed: double space or patty weight missing");
+  process.exit(1);
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output/entry.txt";
 const outPath = outDir.endsWith("entry.txt") ? outDir : join(outDir, "entry.txt");
